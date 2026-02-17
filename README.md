@@ -46,4 +46,4 @@ Python application focused on data processing and structured program flow.
 
 ## 📫 Contact
 📧 canntuba08@gmail.com  
-🔗 https://github.com/tuubacann
+🔗 https://www.linkedin.com/in/tuba-can-7297b82a4/
